@@ -1,0 +1,75 @@
+2026-03-03 19:39:26,821 - ERROR - Pipeline failed for Delhi: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Delhi&units=metric
+2026-03-03 19:54:32,583 - INFO - Success for Delhi
+2026-03-03 20:02:52,529 - INFO - Success for Lucknow
+2026-03-03 20:02:53,816 - INFO - Success for Delhi
+2026-03-03 20:05:18,219 - INFO - [1/1] Running pipeline for Delhi...
+2026-03-03 20:05:19,536 - INFO - Success for Delhi
+2026-03-03 20:05:19,536 - INFO - [1/1] Finished pipeline for Delhi.
+2026-03-03 20:05:53,987 - INFO - Running one pipeline cycle.
+2026-03-03 20:05:53,988 - INFO - [1/2] Running pipeline for Lucknow...
+2026-03-03 20:05:55,263 - INFO - Success for Lucknow
+2026-03-03 20:05:55,264 - INFO - [1/2] Finished pipeline for Lucknow.
+2026-03-03 20:05:55,266 - INFO - [2/2] Running pipeline for Delhi...
+2026-03-03 20:05:56,431 - INFO - Success for Delhi
+2026-03-03 20:05:56,432 - INFO - [2/2] Finished pipeline for Delhi.
+2026-03-03 20:07:41,783 - INFO - Running one pipeline cycle.
+2026-03-03 20:07:41,783 - INFO - [1/2] Running pipeline for Lucknow...
+2026-03-03 20:07:43,285 - INFO - Success for Lucknow
+2026-03-03 20:07:43,286 - INFO - [1/2] Finished pipeline for Lucknow.
+2026-03-03 20:07:43,289 - INFO - [2/2] Running pipeline for Delhi...
+2026-03-03 20:07:44,201 - INFO - Success for Delhi
+2026-03-03 20:07:44,201 - INFO - [2/2] Finished pipeline for Delhi.
+2026-03-03 20:08:21,232 - INFO - Starting scheduler mode. Press Ctrl+C to stop.
+2026-03-03 20:08:22,685 - INFO - Success for Lucknow
+2026-03-03 20:08:23,884 - INFO - Success for Delhi
+2026-03-03 20:09:13,539 - INFO - Scheduler stopped by user.
+2026-03-03 20:09:32,055 - INFO - Starting scheduler mode. Press Ctrl+C to stop.
+2026-03-03 20:09:33,861 - INFO - Success for Lucknow
+2026-03-03 20:09:35,228 - INFO - Success for Delhi
+2026-03-03 20:22:47,868 - INFO - Scheduler stopped by user.
+2026-03-06 12:06:54,358 - INFO - Running one pipeline cycle.
+2026-03-06 12:06:54,358 - INFO - [1/2] Running pipeline for Lucknow...
+2026-03-06 12:06:55,346 - INFO - Success for Lucknow
+2026-03-06 12:06:55,347 - INFO - [1/2] Finished pipeline for Lucknow.
+2026-03-06 12:06:55,347 - INFO - [2/2] Running pipeline for Delhi...
+2026-03-06 12:06:56,207 - INFO - Success for Delhi
+2026-03-06 12:06:56,208 - INFO - [2/2] Finished pipeline for Delhi.
+2026-03-06 12:07:35,449 - INFO - Running one pipeline cycle.
+2026-03-06 12:07:35,449 - INFO - [1/2] Running pipeline for Lucknow...
+2026-03-06 12:07:36,531 - INFO - Success for Lucknow
+2026-03-06 12:07:36,531 - INFO - [1/2] Finished pipeline for Lucknow.
+2026-03-06 12:07:36,531 - INFO - [2/2] Running pipeline for Delhi...
+2026-03-06 12:07:37,395 - INFO - Success for Delhi
+2026-03-06 12:07:37,395 - INFO - [2/2] Finished pipeline for Delhi.
+2026-03-06 12:09:07,322 - INFO - Running one pipeline cycle.
+2026-03-06 12:09:07,322 - INFO - [1/2] Running pipeline for Lucknow...
+2026-03-06 12:09:08,126 - INFO - Success for Lucknow
+2026-03-06 12:09:08,126 - INFO - [1/2] Finished pipeline for Lucknow.
+2026-03-06 12:09:08,126 - INFO - [2/2] Running pipeline for Delhi...
+2026-03-06 12:09:08,885 - INFO - Success for Delhi
+2026-03-06 12:09:08,885 - INFO - [2/2] Finished pipeline for Delhi.
+2026-03-06 12:13:40,702 - INFO - Running one pipeline cycle.
+2026-03-06 12:13:40,702 - INFO - [1/2] Running pipeline for Lucknow...
+2026-03-06 12:13:42,385 - INFO - Success for Lucknow
+2026-03-06 12:13:42,386 - INFO - [1/2] Finished pipeline for Lucknow.
+2026-03-06 12:13:42,387 - INFO - [2/2] Running pipeline for Delhi...
+2026-03-06 12:13:43,430 - INFO - Success for Delhi
+2026-03-06 12:13:43,430 - INFO - [2/2] Finished pipeline for Delhi.
+2026-03-06 12:14:11,681 - INFO - Running one pipeline cycle.
+2026-03-06 12:14:11,681 - INFO - [1/2] Running pipeline for Lucknow...
+2026-03-06 12:14:13,000 - INFO - Success for Lucknow
+2026-03-06 12:14:13,001 - INFO - [1/2] Finished pipeline for Lucknow.
+2026-03-06 12:14:13,001 - INFO - [2/2] Running pipeline for Delhi...
+2026-03-06 12:14:14,103 - INFO - Success for Delhi
+2026-03-06 12:14:14,103 - INFO - [2/2] Finished pipeline for Delhi.
+2026-03-06 12:14:14,161 - INFO - Running one pipeline cycle.
+2026-03-06 12:14:14,161 - INFO - [1/2] Running pipeline for Lucknow...
+2026-03-06 12:14:15,252 - INFO - Success for Lucknow
+2026-03-06 12:14:15,252 - INFO - [1/2] Finished pipeline for Lucknow.
+2026-03-06 12:14:15,254 - INFO - [2/2] Running pipeline for Delhi...
+2026-03-06 12:14:16,248 - INFO - Success for Delhi
+2026-03-06 12:14:16,249 - INFO - [2/2] Finished pipeline for Delhi.
+2026-03-06 12:14:38,715 - INFO - Running one pipeline cycle.
+2026-03-06 12:14:38,716 - INFO - [1/1] Running pipeline for Delhi...
+2026-03-06 12:14:39,963 - INFO - Success for Delhi
+2026-03-06 12:14:39,964 - INFO - [1/1] Finished pipeline for Delhi.
